@@ -25,7 +25,7 @@ capture_*.gd는 화면 확인 도구이며 일부는 경로 인자가 필요합�
 
 ## 실행 배포
 
-기존에 확인한 THE_LAST_HEIR_011.zip은 GitHub Releases 자산으로 올립니다.
+기존에 확인한 로컬 실행 ZIP의 이름은 THE_LAST_HEIR_011.zip입니다. 현재 [v011 GitHub Releases](https://github.com/testkkj/THE_LAST_HEIR/releases/tag/v011)의 공개 자산 이름은 `THE_LAST_HEIR_GITHUB_011.zip`입니다.
 프로젝트 소스·에셋·개발 기본 자료·검사·문서가 저장소 추적 대상입니다.
 EXE/PCK/ZIP과 .godot, 개인 저장, 로그·스크린샷·구버전 전체는 기본 추적 대상에서 제외합니다.
 재패키징은 package_windows.gd를 읽고 진행하세요. 이는 표준 엔진 내보내기와 다른 기존 PCK 묶기 방식입니다.
